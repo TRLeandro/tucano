@@ -1,0 +1,7 @@
+tucano
+
+*.db
+
+*.db-wal
+
+*.db-shm
